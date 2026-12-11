@@ -49,18 +49,19 @@ No alternative recovery mechanism was identified in the reviewed contract and de
 - Passed: 35
 - Failed: 0
 - Source modifications: None
-- Test modifications: None
-
-The existing tests do not directly cover the last-administrator self-revocation scenario.
+- Full test suite: 36 passed, 0 failed, 0 skipped.
+- PoC test: `testLastAdminCanRevokeOwnAuthorization()` passed.
+- Test modifications: Added the PoC test to `test/ValueRegistry.t.sol`.
+- The self-revocation scenario is directly covered by the added test.
 
 ## 5. Repository Changes
-
-A local change was observed in foundry.lock:
 
 - Dependency: lib/dss-test
 - Revision: 61cf29fc0cf0c177a3b4072b433c43a7326ccd7b
 
-No changes were observed in the contract source or test files.
+- Contract source modifications: None.
+- Test modifications: Added `testLastAdminCanRevokeOwnAuthorization()` to `test/ValueRegistry.t.sol`.
+- Audit report: Documents VR-01 and its proof-of-concept test.
 
 ## 6. Conclusion
 
